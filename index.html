@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Visão Executiva — Gestão de Preço e Negociação</title>
+<style>
+:root{
+  --bg:#ffffff;
+  --card:#FDECEC; /* rosa-claro base */
+  --accent:#E75A70; /* rosado principal */
+  --accent2:#F38C9C; /* rosado claro */
+  --line2:#9CA3AF; /* cinza 2ª série */
+  --text:#1F2937;
+  --muted:#6B7280;
+  --ok:#59A985;
+  --warn:#C24156;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font:16px/1.4 "Segoe UI", Roboto, Arial, sans-serif;color:var(--text);}
+.page{max-width:1224px;margin:28px auto;padding:0 24px;}
+h1{margin:0 0 6px;font-size:24px;letter-spacing:.2px;}
+.subtitle{color:var(--muted);margin-bottom:10px;}
+.grid{display:grid;gap:12px;}
+.card{background:var(--card);border-radius:10px;padding:14px 16px;}
+
+/* Big numbers em uma linha */
+.efficiency{grid-template-columns:repeat(3,1fr);margin-top:8px;}
+.kpi-title{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;}
+.bn{display:flex;align-items:baseline;gap:8px;}
+.bn .value{font-size:28px;font-weight:800;}
+.bn .unit{font-size:14px;color:var(--muted);}
+.delta{font-size:12px;padding:2px 6px;border-radius:999px;background:#fff;border:1px solid #f3d2d7;}
+.delta.pos{color:var(--ok);border-color:#cfe8dc;}
+.delta.neg{color:var(--warn);border-color:#f3c6cc;}
+.kpi-foot{font-size:12px;color:var(--muted);}
+
+/* Evolutivo Financeiro */
+.chart{background:#fff;border:1px solid #f3d2d7;border-radius:10px;padding:10px;}
+.chart h4{margin:0 0 8px;font-size:12px;color:var(--muted);}
+.legend{display:flex;gap:16px;font-size:12px;color:var(--muted);margin-top:6px;}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;}
+.lg1{background:var(--accent);}
+.lg2{background:var(--line2);}
+
+/* Donuts (Posicionamento de Preços) */
+.donuts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+</html>
